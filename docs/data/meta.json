@@ -1,9 +1,9 @@
 {
- "lastRun": "2026-11-27T16:48:36Z",
+ "lastRun": "2026-11-28T15:40:09Z",
  "sources": {
   "ticketmaster": {
    "status": "ok",
-   "events": 336,
+   "events": 339,
    "errors": 0,
    "message": null
   },
@@ -66,9 +66,9 @@
  ],
  "notFound": [],
  "notes": [],
- "rawEvents": 336,
+ "rawEvents": 339,
  "skippedNoLocation": 0,
  "totalFailure": false,
- "lastSuccess": "2026-11-27T16:48:36Z",
+ "lastSuccess": "2026-11-28T15:40:09Z",
  "eventsCount": 62
 }
