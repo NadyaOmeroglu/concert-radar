@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-11-28T15:40:09Z",
+ "generatedAt": "2026-11-29T15:41:22Z",
  "new": [],
  "changed": [],
  "onsale_soon": [],
- "removed": []
+ "removed": [
+  {
+   "id": "ecaaaedeea7ac8f9140b77a9a426f16829f6eb31",
+   "artist": "Imagine Dragons",
+   "title": "Imagine Dragons - Saturday",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "city": "Abu Dhabi",
+   "country": "AE",
+   "venue": "Etihad Live, Yas Island",
+   "status": "onsale",
+   "onsale_date": "2026-05-21T08:00:00Z",
+   "url": "https://www.ticketmaster.ae/event/imagine-dragons-saturday-tickets/1612820399"
+  }
+ ]
 }
