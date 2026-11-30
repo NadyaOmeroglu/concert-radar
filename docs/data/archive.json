@@ -1,5 +1,48 @@
 [
  {
+  "id": "3dfbf5b70d84c7b6b87c350c7d5f76cf82d75188",
+  "artist": "Muse",
+  "title": "Muse - The Wow! Signal Europa Tour",
+  "date": "2026-11-29",
+  "time": "19:30",
+  "timezone": "Europe/Amsterdam",
+  "city": "Amsterdam",
+  "country": "NL",
+  "venue": "Ziggo Dome",
+  "status": "onsale",
+  "onsale_date": "2026-06-19T08:00:00Z",
+  "price_min": null,
+  "currency": null,
+  "ticket_urls": [
+   {
+    "source": "ticketmaster",
+    "url": "https://www.ticketmaster.nl/event/muse-the-wow-signal-europa-tour-tickets/305084425?language=en-us"
+   },
+   {
+    "source": "ticketmaster",
+    "url": "https://www.ticketmaster.nl/event/muse-%7C-venue-premium-packages-tickets/264206215?language=en-us"
+   }
+  ],
+  "sources": [
+   "ticketmaster"
+  ],
+  "source_ids": [
+   "ticketmaster:Z698xZbpZ1kGAe78P",
+   "ticketmaster:Z698xZbpZ1ka0FkF4"
+  ],
+  "last_seen": "2026-11-29T15:41:22Z",
+  "missing_runs": 0,
+  "first_seen": "2026-10-21T12:01:17Z",
+  "changed": [
+   {
+    "field": "time",
+    "from": "20:00",
+    "to": "19:30",
+    "at": "2026-11-23T18:26:26Z"
+   }
+  ]
+ },
+ {
   "id": "21eff0e9b41e7089a69b809b313958a14dea44b9",
   "artist": "Muse",
   "title": "Muse - The Wow! Signal Europa Tour",
