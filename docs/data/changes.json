@@ -1,50 +1,7 @@
 {
- "generatedAt": "2026-12-02T02:59:31Z",
+ "generatedAt": "2026-12-03T07:46:36Z",
  "new": [],
- "changed": [
-  {
-   "id": "f7e3adef1180c0c76b75e971303b33fc70d1e46a",
-   "artist": "Muse",
-   "title": "Muse - The Wow! Signal Europa Tour",
-   "date": "2026-12-07",
-   "time": "19:30",
-   "city": "Zürich",
-   "country": "CH",
-   "venue": "Hallenstadion",
-   "status": "onsale",
-   "onsale_date": "2026-06-19T08:00:00Z",
-   "url": "https://www.ticketmaster.ch/event/muse-the-wow-signal-europa-tour-tickets/268683083?language=en-us",
-   "changes": [
-    {
-     "field": "time",
-     "from": "20:00",
-     "to": "19:30",
-     "at": "2026-12-02T02:59:31Z"
-    }
-   ]
-  },
-  {
-   "id": "bd66ab4c266cbd2ccd7823e9b4e1636ea44c962f",
-   "artist": "Muse",
-   "title": "Muse - The Wow! Signal Europa Tour",
-   "date": "2026-12-08",
-   "time": "19:30",
-   "city": "Zürich",
-   "country": "CH",
-   "venue": "Hallenstadion",
-   "status": "onsale",
-   "onsale_date": "2026-06-19T08:00:00Z",
-   "url": "https://www.ticketmaster.ch/event/muse-the-wow-signal-europa-tour-tickets/1125567705?language=en-us",
-   "changes": [
-    {
-     "field": "time",
-     "from": "20:00",
-     "to": "19:30",
-     "at": "2026-12-02T02:59:31Z"
-    }
-   ]
-  }
- ],
+ "changed": [],
  "onsale_soon": [],
  "removed": []
 }
