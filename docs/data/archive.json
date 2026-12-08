@@ -1,5 +1,43 @@
 [
  {
+  "id": "f7e3adef1180c0c76b75e971303b33fc70d1e46a",
+  "artist": "Muse",
+  "title": "Muse - The Wow! Signal Europa Tour",
+  "date": "2026-12-07",
+  "time": "19:30",
+  "timezone": "Europe/Zurich",
+  "city": "Zürich",
+  "country": "CH",
+  "venue": "Hallenstadion",
+  "status": "onsale",
+  "onsale_date": "2026-06-19T08:00:00Z",
+  "price_min": null,
+  "currency": null,
+  "ticket_urls": [
+   {
+    "source": "ticketmaster",
+    "url": "https://www.ticketmaster.ch/event/muse-the-wow-signal-europa-tour-tickets/268683083?language=en-us"
+   }
+  ],
+  "sources": [
+   "ticketmaster"
+  ],
+  "source_ids": [
+   "ticketmaster:Z698xZu3Z1kaIQded"
+  ],
+  "last_seen": "2026-12-07T19:53:36Z",
+  "missing_runs": 0,
+  "first_seen": "2026-10-21T12:01:17Z",
+  "changed": [
+   {
+    "field": "time",
+    "from": "20:00",
+    "to": "19:30",
+    "at": "2026-12-02T02:59:31Z"
+   }
+  ]
+ },
+ {
   "id": "4fa6ed227b3f267a032d84fd613b6fab47b65a6d",
   "artist": "Muse",
   "title": "Muse - The Wow! Signal Europa Tour",
