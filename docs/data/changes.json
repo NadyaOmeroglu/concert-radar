@@ -1,100 +1,21 @@
 {
- "generatedAt": "2026-12-10T23:03:58Z",
+ "generatedAt": "2026-12-11T23:43:02Z",
  "new": [
   {
-   "id": "e764a256e4836c483cfeb06c0ad163614fd78b43",
+   "id": "740ffd9f905ba9e94d67795a4f82312cd9e5072f",
    "artist": "Bruno Mars",
    "title": "Bruno Mars - The Romantic Tour",
-   "date": "2027-07-13",
-   "time": "19:00",
-   "city": "Munich",
-   "country": "DE",
-   "venue": "Allianz Arena",
-   "status": "offsale",
-   "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us"
-  },
-  {
-   "id": "1eb70a85002f0b42719e6e6ef6b6d094680cb9d5",
-   "artist": "Bruno Mars",
-   "title": "Bruno Mars - The Romantic Tour",
-   "date": "2027-07-14",
-   "time": "19:00",
-   "city": "Munich",
-   "country": "DE",
-   "venue": "Allianz Arena",
-   "status": "offsale",
-   "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us"
-  },
-  {
-   "id": "cbd5431b5474cae30cc28132b2281c36773d3c22",
-   "artist": "Bruno Mars",
-   "title": "Bruno Mars - The Romantic Tour",
-   "date": "2027-07-18",
-   "time": "19:10",
-   "city": "Stockholm",
-   "country": "SE",
-   "venue": "Strawberry Arena",
-   "status": "offsale",
-   "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/840780459?language=en-us"
-  },
-  {
-   "id": "63a2a78b3a1f32d4d4863f06a9ea175db937d019",
-   "artist": "Bruno Mars",
-   "title": "Bruno Mars - The Romantic Tour",
-   "date": "2027-07-23",
-   "time": "17:00",
-   "city": "Warsaw",
-   "country": "PL",
-   "venue": "Orlen Narodowy",
-   "status": "offsale",
-   "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/599164695?language=en-us"
-  },
-  {
-   "id": "6df132cf7d4dc0a4055d9e2b2d3da5b9bd92579a",
-   "artist": "Bruno Mars",
-   "title": "Bruno Mars - The Romantic Tour",
-   "date": "2027-07-28",
-   "time": "19:00",
-   "city": "Vienna",
-   "country": "AT",
-   "venue": "Ernst-Happel-Stadion",
-   "status": "offsale",
-   "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707?language=en-us"
-  },
-  {
-   "id": "0fdbcfbab0cb99d45b35313eefd6e76a1b5779db",
-   "artist": "Bruno Mars",
-   "title": "Bruno Mars - The Romantic Tour",
-   "date": "2027-08-05",
-   "time": "20:00",
-   "city": "Zürich",
-   "country": "CH",
-   "venue": "Stadion Letzigrund",
-   "status": "offsale",
-   "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/427443751?language=en-us"
-  },
-  {
-   "id": "179f5bdc2f4e23b11167c00f625034ed9885a56d",
-   "artist": "Bruno Mars",
-   "title": "Bruno Mars - The Romantic Tour",
-   "date": "2027-08-10",
+   "date": "2027-08-11",
    "time": "20:30",
    "city": "Barcelona",
    "country": "ES",
    "venue": "Estadi Olímpic Lluis Companys",
-   "status": "offsale",
-   "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us"
+   "status": "onsale",
+   "onsale_date": "2026-12-11T10:00:00Z",
+   "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/538571462?language=en-us"
   }
  ],
- "changed": [],
- "onsale_soon": [
+ "changed": [
   {
    "id": "9bc30ddaaa3b64c0a75a577cb06afb57ddd8aa5f",
    "artist": "Bruno Mars",
@@ -104,9 +25,17 @@
    "city": "Munich",
    "country": "DE",
    "venue": "Allianz Arena",
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/90738260?language=en-us"
+   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/90738260?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "e764a256e4836c483cfeb06c0ad163614fd78b43",
@@ -117,9 +46,17 @@
    "city": "Munich",
    "country": "DE",
    "venue": "Allianz Arena",
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us"
+   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/1012290624?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "1eb70a85002f0b42719e6e6ef6b6d094680cb9d5",
@@ -130,9 +67,17 @@
    "city": "Munich",
    "country": "DE",
    "venue": "Allianz Arena",
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us"
+   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/270912861?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "ad57fba2dbac65039e7602d2e5eb89e5c6c494bb",
@@ -143,9 +88,17 @@
    "city": "Stockholm",
    "country": "SE",
    "venue": "Strawberry Arena",
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/923244029?language=en-us"
+   "url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/923244029?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "cbd5431b5474cae30cc28132b2281c36773d3c22",
@@ -156,9 +109,17 @@
    "city": "Stockholm",
    "country": "SE",
    "venue": "Strawberry Arena",
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/840780459?language=en-us"
+   "url": "https://www.ticketmaster.se/event/bruno-mars-the-romantic-tour-tickets/840780459?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "a6d0c05c2a2a5320eab237c9ef89b5f89fc846a1",
@@ -168,10 +129,24 @@
    "time": "17:00",
    "city": "Warsaw",
    "country": "PL",
-   "venue": "Orlen Narodowy",
-   "status": "offsale",
+   "venue": "ORLEN Narodowy",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/187013564?language=en-us"
+   "url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/187013564?language=en-us",
+   "changes": [
+    {
+     "field": "venue",
+     "from": "Orlen Narodowy",
+     "to": "ORLEN Narodowy",
+     "at": "2026-12-11T23:43:02Z"
+    },
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "63a2a78b3a1f32d4d4863f06a9ea175db937d019",
@@ -181,10 +156,24 @@
    "time": "17:00",
    "city": "Warsaw",
    "country": "PL",
-   "venue": "Orlen Narodowy",
-   "status": "offsale",
+   "venue": "ORLEN Narodowy",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/599164695?language=en-us"
+   "url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/599164695?language=en-us",
+   "changes": [
+    {
+     "field": "venue",
+     "from": "Orlen Narodowy",
+     "to": "ORLEN Narodowy",
+     "at": "2026-12-11T23:43:02Z"
+    },
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "2a150bdab0ed8f3a9b51feb78a8b8ee888070140",
@@ -195,9 +184,17 @@
    "city": "Vienna",
    "country": "AT",
    "venue": "Ernst-Happel-Stadion",
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/372839561?language=en-us"
+   "url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/372839561?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "6df132cf7d4dc0a4055d9e2b2d3da5b9bd92579a",
@@ -208,9 +205,17 @@
    "city": "Vienna",
    "country": "AT",
    "venue": "Ernst-Happel-Stadion",
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707?language=en-us"
+   "url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "c0bdf949a36234e281f637eb02d6bc89e6a098f1",
@@ -221,9 +226,17 @@
    "city": "Zürich",
    "country": "CH",
    "venue": "Stadion Letzigrund",
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/610841911?language=en-us"
+   "url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/610841911?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "0fdbcfbab0cb99d45b35313eefd6e76a1b5779db",
@@ -234,9 +247,17 @@
    "city": "Zürich",
    "country": "CH",
    "venue": "Stadion Letzigrund",
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/427443751?language=en-us"
+   "url": "https://www.ticketmaster.ch/event/bruno-mars-the-romantic-tour-tickets/427443751?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "97e15992c60dfabf1bd99b34e327c5679bf9365e",
@@ -247,9 +268,17 @@
    "city": "Barcelona",
    "country": "ES",
    "venue": "Estadi Olímpic Lluis Companys",
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1308343311?language=en-us"
+   "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1308343311?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   },
   {
    "id": "179f5bdc2f4e23b11167c00f625034ed9885a56d",
@@ -260,10 +289,19 @@
    "city": "Barcelona",
    "country": "ES",
    "venue": "Estadi Olímpic Lluis Companys",
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-11T09:00:00Z",
-   "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us"
+   "url": "https://www.ticketmaster.es/event/bruno-mars-the-romantic-tour-tickets/1272928921?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-11T23:43:02Z"
+    }
+   ]
   }
  ],
+ "onsale_soon": [],
  "removed": []
 }
