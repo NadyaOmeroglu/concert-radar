@@ -1,7 +1,35 @@
 {
- "generatedAt": "2026-12-13T21:54:37Z",
- "new": [],
+ "generatedAt": "2026-12-15T02:08:10Z",
+ "new": [
+  {
+   "id": "bc4086166aa85e5300bd7d08bc2afdf6060145cc",
+   "artist": "Bruno Mars",
+   "title": "Bruno Mars - The Romantic Tour",
+   "date": "2027-07-24",
+   "time": "17:00",
+   "city": "Warsaw",
+   "country": "PL",
+   "venue": "ORLEN Narodowy",
+   "status": "offsale",
+   "onsale_date": "2026-12-15T08:00:00Z",
+   "url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/1499379984?language=en-us"
+  }
+ ],
  "changed": [],
- "onsale_soon": [],
+ "onsale_soon": [
+  {
+   "id": "bc4086166aa85e5300bd7d08bc2afdf6060145cc",
+   "artist": "Bruno Mars",
+   "title": "Bruno Mars - The Romantic Tour",
+   "date": "2027-07-24",
+   "time": "17:00",
+   "city": "Warsaw",
+   "country": "PL",
+   "venue": "ORLEN Narodowy",
+   "status": "offsale",
+   "onsale_date": "2026-12-15T08:00:00Z",
+   "url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/1499379984?language=en-us"
+  }
+ ],
  "removed": []
 }
