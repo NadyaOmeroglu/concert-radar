@@ -1,29 +1,35 @@
 {
- "generatedAt": "2026-12-16T02:28:04Z",
- "new": [],
- "changed": [
+ "generatedAt": "2026-12-16T17:24:00Z",
+ "new": [
   {
-   "id": "bc4086166aa85e5300bd7d08bc2afdf6060145cc",
+   "id": "6f77da4b45734760cd789eab65d8cbf010f718e6",
    "artist": "Bruno Mars",
    "title": "Bruno Mars - The Romantic Tour",
-   "date": "2027-07-24",
-   "time": "17:00",
-   "city": "Warsaw",
-   "country": "PL",
-   "venue": "ORLEN Narodowy",
-   "status": "onsale",
-   "onsale_date": "2026-12-15T08:00:00Z",
-   "url": "https://www.ticketmaster.pl/event/bruno-mars-the-romantic-tour-tickets/1499379984?language=en-us",
-   "changes": [
-    {
-     "field": "status",
-     "from": "offsale",
-     "to": "onsale",
-     "at": "2026-12-16T02:28:04Z"
-    }
-   ]
+   "date": "2027-07-31",
+   "time": "19:00",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "venue": null,
+   "status": "offsale",
+   "onsale_date": "2026-12-18T09:00:00Z",
+   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/557204866?language=en-us"
   }
  ],
- "onsale_soon": [],
+ "changed": [],
+ "onsale_soon": [
+  {
+   "id": "6f77da4b45734760cd789eab65d8cbf010f718e6",
+   "artist": "Bruno Mars",
+   "title": "Bruno Mars - The Romantic Tour",
+   "date": "2027-07-31",
+   "time": "19:00",
+   "city": "Frankfurt am Main",
+   "country": "DE",
+   "venue": null,
+   "status": "offsale",
+   "onsale_date": "2026-12-18T09:00:00Z",
+   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/557204866?language=en-us"
+  }
+ ],
  "removed": []
 }
