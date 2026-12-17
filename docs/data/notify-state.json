@@ -40,7 +40,8 @@
   "6df132cf7d4dc0a4055d9e2b2d3da5b9bd92579a": "2026-12-11T09:00:00Z",
   "0fdbcfbab0cb99d45b35313eefd6e76a1b5779db": "2026-12-11T09:00:00Z",
   "179f5bdc2f4e23b11167c00f625034ed9885a56d": "2026-12-11T09:00:00Z",
-  "bc4086166aa85e5300bd7d08bc2afdf6060145cc": "2026-12-15T08:00:00Z"
+  "bc4086166aa85e5300bd7d08bc2afdf6060145cc": "2026-12-15T08:00:00Z",
+  "6f77da4b45734760cd789eab65d8cbf010f718e6": "2026-12-18T09:00:00Z"
  },
  "sourceStatus": {
   "ticketmaster": "ok",
@@ -48,5 +49,5 @@
   "platinumlist": "ok"
  },
  "ambiguous": [],
- "lastNotified": "2026-12-16T17:25:36Z"
+ "lastNotified": "2026-12-17T13:26:41Z"
 }
