@@ -1,8 +1,7 @@
 {
- "generatedAt": "2026-12-17T13:25:31Z",
+ "generatedAt": "2026-12-18T12:58:54Z",
  "new": [],
- "changed": [],
- "onsale_soon": [
+ "changed": [
   {
    "id": "6f77da4b45734760cd789eab65d8cbf010f718e6",
    "artist": "Bruno Mars",
@@ -12,10 +11,19 @@
    "city": "Frankfurt am Main",
    "country": "DE",
    "venue": null,
-   "status": "offsale",
+   "status": "onsale",
    "onsale_date": "2026-12-18T09:00:00Z",
-   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/557204866?language=en-us"
+   "url": "https://www.ticketmaster.de/event/bruno-mars-the-romantic-tour-tickets/557204866?language=en-us",
+   "changes": [
+    {
+     "field": "status",
+     "from": "offsale",
+     "to": "onsale",
+     "at": "2026-12-18T12:58:54Z"
+    }
+   ]
   }
  ],
+ "onsale_soon": [],
  "removed": []
 }
