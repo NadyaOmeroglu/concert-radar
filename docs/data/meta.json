@@ -1,9 +1,9 @@
 {
- "lastRun": "2026-12-19T12:29:09Z",
+ "lastRun": "2026-12-20T12:35:34Z",
  "sources": {
   "ticketmaster": {
    "status": "ok",
-   "events": 361,
+   "events": 357,
    "errors": 0,
    "message": null
   },
@@ -72,9 +72,9 @@
    "message": "event page has no structured (JSON-LD) event data: https://dubai.platinumlist.net/event-tickets/110654/the-australian-pink-floyd-show-in-dubai"
   }
  ],
- "rawEvents": 361,
+ "rawEvents": 357,
  "skippedNoLocation": 0,
  "totalFailure": false,
- "lastSuccess": "2026-12-19T12:29:09Z",
+ "lastSuccess": "2026-12-20T12:35:34Z",
  "eventsCount": 73
 }
