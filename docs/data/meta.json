@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-24T14:03:21Z",
+ "lastRun": "2026-12-25T14:00:08Z",
  "sources": {
   "ticketmaster": {
    "status": "ok",
@@ -75,6 +75,6 @@
  "rawEvents": 353,
  "skippedNoLocation": 0,
  "totalFailure": false,
- "lastSuccess": "2026-12-24T14:03:21Z",
+ "lastSuccess": "2026-12-25T14:00:08Z",
  "eventsCount": 73
 }
