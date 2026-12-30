@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-29T15:12:23Z",
+ "lastRun": "2026-12-30T14:30:24Z",
  "sources": {
   "ticketmaster": {
    "status": "ok",
@@ -14,10 +14,10 @@
    "message": null
   },
   "platinumlist": {
-   "status": "unavailable",
+   "status": "ok",
    "events": 0,
    "errors": 0,
-   "message": "Platinumlist answered HTTP 403 (anti-bot protection); not bypassing"
+   "message": null
   }
  },
  "ambiguousArtists": [],
@@ -69,6 +69,6 @@
  "rawEvents": 353,
  "skippedNoLocation": 0,
  "totalFailure": false,
- "lastSuccess": "2026-12-29T15:12:23Z",
+ "lastSuccess": "2026-12-30T14:30:24Z",
  "eventsCount": 73
 }
