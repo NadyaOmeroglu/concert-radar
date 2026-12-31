@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-30T14:30:24Z",
+ "lastRun": "2026-12-31T14:42:44Z",
  "sources": {
   "ticketmaster": {
    "status": "ok",
@@ -65,10 +65,16 @@
   "BLACKPINK"
  ],
  "notFound": [],
- "notes": [],
+ "notes": [
+  {
+   "artist": "P!nk",
+   "source": "platinumlist",
+   "message": "event page has no structured (JSON-LD) event data: https://dubai.platinumlist.net/event-tickets/110654/the-australian-pink-floyd-show-in-dubai"
+  }
+ ],
  "rawEvents": 353,
  "skippedNoLocation": 0,
  "totalFailure": false,
- "lastSuccess": "2026-12-30T14:30:24Z",
+ "lastSuccess": "2026-12-31T14:42:44Z",
  "eventsCount": 73
 }
